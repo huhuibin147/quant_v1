@@ -1,0 +1,21 @@
+database:
+  path: "data/quant.db"
+
+data_source:
+  preferred: "akshare"
+  fallback: "baostock"
+
+crawler:
+  request_interval: 2
+  timeout: 30
+  max_retries: 3
+
+backtest:
+  initial_capital: 100000
+  commission_rate: 0.0003
+  slippage: 0
+  stamp_tax: 0.001
+
+logging:
+  level: "INFO"
+  file: "logs/quant.log"
